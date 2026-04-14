@@ -1,0 +1,33 @@
+root = true
+
+[*]
+indent_style = tab
+tab_width = 2
+end_of_line = crlf
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+[*.cs]
+end_of_line = crlf
+
+[*.{csproj,vbproj,vcxproj,vcxproj.filters,proj,projitems,shproj}]
+end_of_line = crlf
+
+[*.{sln,slnx}]
+end_of_line = crlf
+
+[*.{props,targets,ruleset,config,nuspec,resx,vsixmanifest,vsct}]
+end_of_line = crlf
+
+[*.{json,jsonc}]
+end_of_line = lf
+
+[*.{yml,yaml}]
+indent_style = space
+indent_size = 2
+end_of_line = lf
+
+[*.md]
+trim_trailing_whitespace = false
+end_of_line = lf
